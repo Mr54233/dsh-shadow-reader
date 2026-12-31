@@ -1530,7 +1530,6 @@ window.__ModuleLoader__.load({
                     onChange: onFileChosen,
                   }),
                 ),
-                message ? h('div', { className: 'sr-msg', role: 'status' }, message) : null,
               ),
               h(
                 'div',
@@ -1732,6 +1731,7 @@ window.__ModuleLoader__.load({
                   h('button', { className: 'sr-btn', type: 'button', onClick: () => runSearch(-1) }, t('searchPrev')),
                   h('button', { className: 'sr-btn', type: 'button', onClick: () => runSearch(1) }, t('searchNext')),
                 ),
+                message ? h('div', { className: 'sr-msg', role: 'status' }, message) : null,
               ),
             )
           : null;

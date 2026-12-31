@@ -1,6 +1,6 @@
 {
   "name": "dsh-shadow-reader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A local TXT and EPUB reader for DeepSeek Harness with chapter navigation, configurable keyboard and mouse shortcuts, and per-book progress.",
   "author": "Mr54233",
