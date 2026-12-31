@@ -1,0 +1,5 @@
+# Installing the bundle adds the reading control to the composer tool row.
+- insert:
+    - id: shadow-reader
+      name: dsh-shadow-reader
+      config: {}

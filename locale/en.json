@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shadow reader",
+    "description": "Shows a local .txt or .epub book as one single line at the end of the message composer tool row (after the Expert and PUA buttons). Clicking the line opens a toggleable quick popup: add, switch, rename or delete books, search forward or backward, and jump by percentage. Detailed settings live in Settings → Shadow reader: characters shown per page, auto-hide after the last page turn, boss text, text color (skin tokens, presets or custom color), quick popup toggle, and keyboard or mouse shortcuts (for example Ctrl+Alt+left click). Books and progress stay in this browser; the plugin sends nothing over the network."
+  }
+}
